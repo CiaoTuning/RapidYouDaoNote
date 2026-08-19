@@ -1,3 +1,5 @@
+
+
 # RapidYouDaoNote
 给自己~~开发~~随便弄的一个轻量级Linux版有道云笔记客户端
 ## 下载
@@ -12,7 +14,7 @@
 懒得打开浏览器
 ## 源码如何使用
 ##### 部署：
-./code文件夹下是代码，clone或者download之后进入该文件夹，下载[electron]
+./code文件夹下是代码，入口文件为 `main.js`，clone或者download之后进入该文件夹，下载[electron]
 ##### 运行：
 ```sh
 npx electron .
@@ -24,7 +26,6 @@ npx electron .
 <p align="center">
   <img src="https://github.com/iBeiKeCyn/RapidYouDaoNote/blob/master/screenshot/screenshot.png?raw=true" alt="chat">
 </p>
-
 
 
 
